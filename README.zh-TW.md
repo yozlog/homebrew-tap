@@ -81,3 +81,9 @@ disc-image-studio --help
 ```bash
 brew install --cask yozlog/tap/kiri
 ```
+
+- [**Oh My Music**](https://tntlabs.kr/shop/oh-my-music)：在選單列顯示目前播放音樂的調性與 BPM。需要 Apple Silicon 與 macOS 14.4 以上版本。
+
+```bash
+brew install --cask yozlog/tap/oh-my-music
+```

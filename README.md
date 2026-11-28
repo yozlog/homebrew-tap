@@ -81,3 +81,9 @@ disc-image-studio --help
 ```bash
 brew install --cask yozlog/tap/kiri
 ```
+
+- [**Oh My Music**](https://tntlabs.kr/shop/oh-my-music): Displays the key and BPM of currently playing music in the menu bar. Apple Silicon and macOS 14.4 or later are required.
+
+```bash
+brew install --cask yozlog/tap/oh-my-music
+```

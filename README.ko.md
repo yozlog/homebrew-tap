@@ -81,3 +81,9 @@ disc-image-studio --help
 ```bash
 brew install --cask yozlog/tap/kiri
 ```
+
+- [**Oh My Music**](https://tntlabs.kr/shop/oh-my-music): 현재 재생 중인 음악의 키와 BPM을 메뉴 막대에 표시합니다. Apple Silicon과 macOS 14.4 이상이 필요합니다.
+
+```bash
+brew install --cask yozlog/tap/oh-my-music
+```
