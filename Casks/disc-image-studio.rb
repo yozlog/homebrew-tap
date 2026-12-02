@@ -1,9 +1,9 @@
 cask "disc-image-studio" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.7.0"
-  sha256 arm:   "9a19a8f667c308854081ba3f9ed61853c408ad52df292c9dfd32bfc59a15f97b",
-         intel: "3d39729cdfbf5c1918e29a869c3206151cf66bc0d44aa2cac818f8ea4d400acf"
+  version "1.8.0"
+  sha256 arm:   "d8055940fdf7f674d0bb1f86a43530e3ac68aa4f7198c5d7e45048f03386a6ae",
+         intel: "2dea0f23937b88c2fb50f9644ae4cbbff84db513b7ad74da41a9bda15542c26a"
 
   url "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/releases/download/v#{version}/DiscImageStudio-CLI-v#{version}-osx-#{arch}.tar.gz"
   name "Disc Image Studio"
