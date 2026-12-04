@@ -87,3 +87,10 @@ brew install --cask yozlog/tap/kiri
 ```bash
 brew install --cask yozlog/tap/oh-my-music
 ```
+
+- [**Agent WeChat**](https://github.com/thisnick/agent-wechat): 사용자와 AI 에이전트를 위한 오픈 소스 WeChat 클라이언트입니다.
+
+```bash
+brew install --cask yozlog/tap/agent-wechat
+wx --help
+```
