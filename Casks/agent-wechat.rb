@@ -1,6 +1,6 @@
 cask "agent-wechat" do
-  version "4.0.0"
-  sha256 "2e9218bf69a67de81d04bd90252d178e7b739bcfada7971b1c623cfd868a3fc5"
+  version "4.2.0"
+  sha256 "633c9b901e4166c92f6687f04d34145bb96320493b0b97e073c5e006a0ca5c46"
 
   url "https://github.com/thisnick/agent-wechat/releases/download/v#{version}/AgentWechat-v#{version}-macos-arm64.dmg"
   name "Agent WeChat"
