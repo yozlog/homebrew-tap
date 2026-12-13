@@ -1,9 +1,9 @@
 cask "stemdeck" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.22.2"
-  sha256 arm:   "019c88e64e32c7e40c6d2ce39f71f5650d52b0cac775aad82bb9df407948a84b",
-         intel: "64801cdf3836a06ca56d79057dad39a6f3cd477a85e8642845a10f20962f98d0"
+  version "0.22.3"
+  sha256 arm:   "f1c46c648069308bd744c34a193e8ddf5480ccef1895488e05cd74f40c955a2b",
+         intel: "d8eb2e2a92bbb105d02fc9b438688b9db1469551a95610f91ba738c1ed51b463"
 
   url "https://github.com/stemdeckapp/stemdeck/releases/download/v#{version}/StemDeck-macOS-#{arch}.dmg"
   name "StemDeck"
