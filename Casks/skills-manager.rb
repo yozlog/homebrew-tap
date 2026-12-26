@@ -1,9 +1,9 @@
 cask "skills-manager" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.49.0"
-  sha256 arm:   "eebdc6d16a6d2367c37b9d89234b3fc72fe7b856382f0fc70cc3c4a9f3a910c7",
-         intel: "404e1ed581a954d26d378b82f652b45e6ae11b3a0b525386ce37d16824ae53f1"
+  version "1.51.0"
+  sha256 arm:   "fecca42a3b8796e5e81eec3423a7dd6d8a2d58ad05e3b92ead2592abf768e4a3",
+         intel: "b165a94ef791051ace60338a83304715a166d4786b9303f7230a0c7fdc46c3d0"
 
   url "https://github.com/xingkongliang/skills-manager/releases/download/v#{version}/skills-manager_#{version}_#{arch}.dmg"
   name "Skills Manager"
