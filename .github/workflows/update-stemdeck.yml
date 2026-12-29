@@ -20,14 +20,34 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Run update script
+      - name: Update cask and push
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/update_stemdeck.py
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
-      - name: Commit and Push changes
-        if: env.UPDATE_NEEDED == 'true'
-        uses: stefanzweifel/git-auto-commit-action@v7
-        with:
-          commit_message: "chore(stemdeck): bump version to ${{ env.LATEST_VERSION }}"
-          file_pattern: "Casks/stemdeck.rb"
+          for attempt in 1 2 3; do
+            git fetch --depth=1 origin '+refs/heads/main:refs/remotes/origin/main'
+            git switch --detach origin/main
+            base=$(git rev-parse HEAD)
+            python3 scripts/update_stemdeck.py
+
+            if git diff --quiet -- Casks/stemdeck.rb; then
+              exit 0
+            fi
+
+            version=$(sed -n 's/^  version "\([^"]*\)"$/\1/p' Casks/stemdeck.rb)
+            git add -- Casks/stemdeck.rb
+            git commit -m "chore(stemdeck): bump version to $version"
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+
+            git fetch --depth=1 origin '+refs/heads/main:refs/remotes/origin/main'
+            if [ "$(git rev-parse origin/main)" = "$base" ]; then
+              exit 1
+            fi
+            echo "main changed during attempt $attempt"
+          done
+          exit 1
