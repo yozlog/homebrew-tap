@@ -90,7 +90,4 @@ brew install --cask yozlog/tap/oh-my-music
 
 - [**Agent WeChat**](https://github.com/thisnick/agent-wechat)：供使用者與 AI agent 使用的開源微信客戶端。
 
-```bash
-brew install --cask yozlog/tap/agent-wechat
-wx --help
-```
+  官方下載已撤下，此 cask 暫停安裝。

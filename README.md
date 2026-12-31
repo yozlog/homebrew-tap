@@ -90,7 +90,4 @@ brew install --cask yozlog/tap/oh-my-music
 
 - [**Agent WeChat**](https://github.com/thisnick/agent-wechat): Open-source WeChat client for people and AI agents.
 
-```bash
-brew install --cask yozlog/tap/agent-wechat
-wx --help
-```
+  Official downloads were withdrawn. This cask is temporarily disabled.

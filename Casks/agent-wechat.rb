@@ -7,6 +7,8 @@ cask "agent-wechat" do
   desc "Native WeChat client for desktop, CLI, and AI agents"
   homepage "https://github.com/thisnick/agent-wechat"
 
+  disable! date: "2026-12-31", because: "the developer paused the project and removed the release downloads"
+
   auto_updates true
   depends_on arch: :arm64
   depends_on macos: :monterey
